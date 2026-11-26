@@ -1,3 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /docs/
+Disallow: /source-photos/
+Disallow: /tools/
+
 Sitemap: https://www.gulfcoastcharm.com/sitemap.xml

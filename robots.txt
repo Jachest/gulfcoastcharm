@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /docs/
 Disallow: /source-photos/
 Disallow: /tools/
 

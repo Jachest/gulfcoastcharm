@@ -15,7 +15,6 @@ Static site for Gulfcoast Charm, a direct-booking vacation rental in St. Petersb
 | `js/site.js` | Configuration block plus header, mobile nav, lightbox, reveal, booking widget logic |
 | `images/` | Property photos, color-corrected for the web |
 | `source-photos/` | The untouched originals, kept for reference and re-processing |
-| `docs/launch-playbook.md` | Direct-booking strategy, setup order, guest experience, marketing plan |
 | `CNAME` | Custom domain for GitHub Pages |
 
 ## Configuration

@@ -268,3 +268,9 @@ footer .bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12p
 .skip{position:absolute;left:-9999px;top:0;z-index:300;background:var(--ink);color:#fff;padding:12px 18px;font-size:.85rem}
 .skip:focus{left:12px;top:12px}
 :focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+
+/* Experience cards on dark */
+.bg-ink .card{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.12)}
+.bg-ink .card h3{color:#fff}
+.bg-ink .card p{color:#C6D2CF}
+.bg-ink .card:hover{box-shadow:none}
